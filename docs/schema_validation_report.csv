@@ -1,0 +1,2 @@
+row_count,column_count,target_column_present,missing_columns,unexpected_columns,schema_valid
+284807,31,True,,,True

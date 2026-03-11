@@ -1,0 +1,6 @@
+insight
+"The strongest production fraud model is xgboost with a ROC AUC of 0.9820, making it the best candidate for operational deployment."
+"The largest estimated fraud exposure is concentrated in the Critical risk band, representing $34,845.43 in modeled case loss."
+"The highest-priority suspicious transaction is 42856, with fraud probability 0.9999 and estimated case loss of $3,827.56."
+"The highest-impact fraud-control strategy is 'Monitor only', covering $28,297.69 in estimated case exposure."
+"Leadership should prioritize P1 and P2 cases, operationalize XGBoost as the primary scoring engine, and use anomaly detection only as a secondary investigative signal."
